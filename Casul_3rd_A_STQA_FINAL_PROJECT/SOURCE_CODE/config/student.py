@@ -1,0 +1,5 @@
+FAMILY_NAME = "Casul"
+FULL_NAME = "Sheila Mae G. Casul"
+YEAR = "3rd"
+SECTION = "A"
+GITHUB_LINK = "Add your GitHub repository link"
